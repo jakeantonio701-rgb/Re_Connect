@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1850" viewBox="0 0 1200 1850" role="img" aria-labelledby="title description">
+  <title id="title">ReConnect administrator workflow</title>
+  <desc id="description">Administrator signs in, reviews the dashboard, manages requests, student accounts, document types and registrar access, then returns to the dashboard or signs out.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1L11 6L1 11Z" fill="#62766a"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#173d2a" flood-opacity=".08"/>
+    </filter>
+    <style>
+      .title { font: 800 36px Manrope, "Segoe UI", sans-serif; fill: #173d2a; }
+      .subtitle { font: 500 18px "DM Sans", "Segoe UI", sans-serif; fill: #64736a; }
+      .lane-title { font: 800 15px "DM Sans", "Segoe UI", sans-serif; letter-spacing: 1.5px; fill: #197448; }
+      .node { fill: #fff; stroke: #dce8df; stroke-width: 2; filter: url(#shadow); }
+      .node-primary { fill: #eaf5ee; stroke: #b8d9c2; }
+      .node-success { fill: #197448; stroke: #125c38; }
+      .node-warning { fill: #fff8eb; stroke: #f0d9a8; }
+      .node-title { font: 700 20px "DM Sans", "Segoe UI", sans-serif; fill: #20372a; text-anchor: middle; }
+      .node-copy { font: 500 16px "DM Sans", "Segoe UI", sans-serif; fill: #64736a; text-anchor: middle; }
+      .node-inverse { font: 700 19px "DM Sans", "Segoe UI", sans-serif; fill: #fff; text-anchor: middle; }
+      .small { font: 700 14px "DM Sans", "Segoe UI", sans-serif; fill: #197448; text-anchor: middle; }
+      .connector { fill: none; stroke: #62766a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+      .connector-soft { fill: none; stroke: #91a498; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+      .connector-join { fill: none; stroke: #91a498; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .lane { fill: #f7faf7; stroke: #e5eee7; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="1850" fill="#f1f6f2"/>
+  <rect x="44" y="38" width="1112" height="1764" rx="28" fill="#fff" stroke="#e1ebe3" stroke-width="2"/>
+  <text class="title" x="600" y="103" text-anchor="middle">Administrator Workflow</text>
+  <text class="subtitle" x="600" y="140" text-anchor="middle">ReConnect · Celtech College of Olongapo City</text>
+
+  <rect x="524" y="186" width="152" height="48" rx="24" fill="#197448"/>
+  <text class="node-inverse" x="600" y="217">START</text>
+  <path class="connector" d="M600 234V267"/>
+
+  <rect class="node" x="350" y="273" width="500" height="76" rx="16"/>
+  <text class="node-title" x="600" y="305">Administrator signs in</text>
+  <text class="node-copy" x="600" y="331">Use an active account with the admin role</text>
+  <path class="connector" d="M600 349V383"/>
+
+  <rect class="node-primary" x="350" y="389" width="500" height="82" rx="16"/>
+  <text class="node-title" x="600" y="423">Open the administrator dashboard</text>
+  <text class="node-copy" x="600" y="451">View all request totals and latest submissions</text>
+  <path class="connector" d="M600 471V512"/>
+
+  <rect class="lane" x="78" y="518" width="1044" height="1028" rx="22"/>
+  <text class="lane-title" x="112" y="555">CHOOSE AN ADMINISTRATION TASK</text>
+
+  <path class="connector-soft" d="M600 512V578H256V610"/>
+  <path class="connector-soft" d="M600 578V610"/>
+  <path class="connector-soft" d="M600 578H944V610"/>
+
+  <rect class="node" x="112" y="616" width="288" height="120" rx="16"/>
+  <text class="node-title" x="256" y="652">Request queue</text>
+  <text class="node-copy" x="256" y="682">Review incoming requests</text>
+  <text class="node-copy" x="256" y="708">Update statuses and notes</text>
+
+  <rect class="node" x="456" y="616" width="288" height="120" rx="16"/>
+  <text class="node-title" x="600" y="652">Student accounts</text>
+  <text class="node-copy" x="600" y="682">Create and edit accounts</text>
+  <text class="node-copy" x="600" y="708">Enable or disable sign-in</text>
+
+  <rect class="node" x="800" y="616" width="288" height="120" rx="16"/>
+  <text class="node-title" x="944" y="652">System settings</text>
+  <text class="node-copy" x="944" y="682">Manage document types</text>
+  <text class="node-copy" x="944" y="708">Manage registrar access</text>
+
+  <path class="connector" d="M256 736V784"/>
+  <path class="connector" d="M600 736V784"/>
+  <path class="connector" d="M944 736V784"/>
+
+  <rect class="node-primary" x="112" y="790" width="288" height="188" rx="16"/>
+  <text class="node-title" x="256" y="827">Process requests</text>
+  <text class="node-copy" x="256" y="859">Search and review details</text>
+  <text class="node-copy" x="256" y="885">Move through review,</text>
+  <text class="node-copy" x="256" y="911">processing, release, or decline</text>
+  <text class="node-copy" x="256" y="937">Changes are recorded in history</text>
+
+  <rect class="node-primary" x="456" y="790" width="288" height="188" rx="16"/>
+  <text class="node-title" x="600" y="827">Maintain student records</text>
+  <text class="node-copy" x="600" y="859">Create or update student details</text>
+  <text class="node-copy" x="600" y="885">Reset a password when needed</text>
+  <text class="node-copy" x="600" y="911">Disable or re-enable access</text>
+  <text class="node-copy" x="600" y="937">With history, disable instead</text>
+  <text class="node-copy" x="600" y="961">of deleting the account</text>
+
+  <rect class="node-primary" x="800" y="790" width="288" height="188" rx="16"/>
+  <text class="node-title" x="944" y="827">Configure the portal</text>
+  <text class="node-copy" x="944" y="859">Add or deactivate document types</text>
+  <text class="node-copy" x="944" y="885">Create registrar accounts</text>
+  <text class="node-copy" x="944" y="911">Enable or disable registrar access</text>
+
+  <path class="connector-join" d="M256 978V1008H600"/>
+  <path class="connector-join" d="M600 978V1008"/>
+  <path class="connector-join" d="M944 978V1008H600"/>
+  <path class="connector" d="M600 1008V1050"/>
+
+  <rect class="node-primary" x="250" y="1056" width="700" height="106" rx="16"/>
+  <text class="node-title" x="600" y="1096">Changes are saved to ReConnect</text>
+  <text class="node-copy" x="600" y="1126">Request, student, document type, and registrar access updates</text>
+  <path class="connector" d="M600 1162V1205"/>
+
+  <rect class="node" x="300" y="1211" width="600" height="90" rx="16"/>
+  <text class="node-title" x="600" y="1248">Return to the dashboard</text>
+  <text class="node-copy" x="600" y="1276">Choose another task or finish admin work</text>
+  <path class="connector" d="M600 1301V1344"/>
+
+  <path d="M600 1344L724 1412L600 1480L476 1412Z" fill="#fff" stroke="#b8d9c2" stroke-width="2.5" filter="url(#shadow)"/>
+  <text class="node-title" x="600" y="1407">More tasks?</text>
+  <text class="node-copy" x="600" y="1432">Return to dashboard</text>
+
+  <text class="small" x="750" y="1406">YES</text>
+  <path class="connector-soft" d="M724 1412H1050V430H856"/>
+  <text class="small" x="570" y="1510">NO</text>
+  <path class="connector" d="M600 1480V1522"/>
+
+  <rect x="515" y="1528" width="170" height="48" rx="24" fill="#197448"/>
+  <text class="node-inverse" x="600" y="1559">SIGN OUT</text>
+  <text class="subtitle" x="600" y="1628" text-anchor="middle">Use administrator access only for authorized institutional tasks.</text>
+</svg>

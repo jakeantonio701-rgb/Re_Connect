@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2200" viewBox="0 0 1200 2200" role="img" aria-labelledby="title description">
+  <title id="title">ReConnect student document request workflow</title>
+  <desc id="description">Updated flowchart of student registration and sign-in, document request validation and submission, registrar processing, and student status tracking.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1L11 6L1 11Z" fill="#62766a"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#173d2a" flood-opacity=".08"/>
+    </filter>
+    <style>
+      .title { font: 800 36px Manrope, "Segoe UI", sans-serif; fill: #173d2a; }
+      .subtitle { font: 500 18px "DM Sans", "Segoe UI", sans-serif; fill: #64736a; }
+      .lane-title { font: 800 15px "DM Sans", "Segoe UI", sans-serif; letter-spacing: 1.5px; fill: #197448; }
+      .node { fill: #fff; stroke: #dce8df; stroke-width: 2; filter: url(#shadow); }
+      .node-primary { fill: #eaf5ee; stroke: #b8d9c2; }
+      .node-success { fill: #197448; stroke: #125c38; }
+      .node-warning { fill: #fff8eb; stroke: #f0d9a8; }
+      .node-error { fill: #fff1ef; stroke: #efc6c0; }
+      .node-title { font: 700 20px "DM Sans", "Segoe UI", sans-serif; fill: #20372a; text-anchor: middle; }
+      .node-copy { font: 500 16px "DM Sans", "Segoe UI", sans-serif; fill: #64736a; text-anchor: middle; }
+      .node-inverse { font: 700 19px "DM Sans", "Segoe UI", sans-serif; fill: #fff; text-anchor: middle; }
+      .small { font: 700 14px "DM Sans", "Segoe UI", sans-serif; fill: #197448; text-anchor: middle; }
+      .connector { fill: none; stroke: #62766a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+      .connector-soft { fill: none; stroke: #91a498; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+      .lane { fill: #f7faf7; stroke: #e5eee7; stroke-width: 1.5; }
+      .divider { stroke: #e4ede6; stroke-width: 1.5; stroke-dasharray: 6 8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="2200" fill="#f1f6f2"/>
+  <rect x="44" y="38" width="1112" height="2124" rx="28" fill="#fff" stroke="#e1ebe3" stroke-width="2"/>
+  <text class="title" x="600" y="103" text-anchor="middle">Student Document Request Workflow</text>
+  <text class="subtitle" x="600" y="140" text-anchor="middle">ReConnect · Celtech College of Olongapo City</text>
+
+  <rect class="lane" x="78" y="178" width="1044" height="1190" rx="22"/>
+  <text class="lane-title" x="112" y="215">STUDENT REQUEST</text>
+
+  <rect x="524" y="235" width="152" height="48" rx="24" fill="#197448"/>
+  <text class="node-inverse" x="600" y="266">START</text>
+  <path class="connector" d="M600 283V315"/>
+
+  <rect class="node" x="350" y="320" width="500" height="76" rx="16"/>
+  <text class="node-title" x="600" y="352">Open ReConnect</text>
+  <text class="node-copy" x="600" y="378">Visit the student and staff portal</text>
+  <path class="connector" d="M600 396V431"/>
+
+  <rect class="node" x="350" y="436" width="500" height="88" rx="16"/>
+  <text class="node-title" x="600" y="472">Sign in as a student or create an account</text>
+  <text class="node-copy" x="600" y="500">New public accounts are student accounts</text>
+  <path class="connector" d="M600 524V558"/>
+
+  <rect class="node-primary" x="350" y="563" width="500" height="76" rx="16"/>
+  <text class="node-title" x="600" y="595">Student dashboard</text>
+  <text class="node-copy" x="600" y="621">Choose “Request a document”</text>
+  <path class="connector" d="M600 639V674"/>
+
+  <rect class="node" x="300" y="679" width="600" height="118" rx="16"/>
+  <text class="node-title" x="600" y="713">Enter the request details</text>
+  <text class="node-copy" x="600" y="743">Student number · document type · purpose</text>
+  <text class="node-copy" x="600" y="770">Academic period is optional</text>
+  <path class="connector" d="M600 797V831"/>
+
+  <path d="M600 831L735 905L600 979L465 905Z" fill="#fff" stroke="#b8d9c2" stroke-width="2.5" filter="url(#shadow)"/>
+  <text class="node-title" x="600" y="899">Details valid?</text>
+  <text class="node-copy" x="600" y="925">Required values and student number</text>
+  <text class="node-copy" x="600" y="949">match the account</text>
+
+  <text class="small" x="558" y="1005">YES</text>
+  <path class="connector" d="M600 979V1031"/>
+  <text class="small" x="775" y="897">NO</text>
+  <path class="connector-soft" d="M735 905H958V997"/>
+  <rect class="node-error" x="818" y="1004" width="280" height="104" rx="16"/>
+  <text class="node-title" x="958" y="1044">Show validation error</text>
+  <text class="node-copy" x="958" y="1073">Correct the form and submit again</text>
+  <path class="connector-soft" d="M958 1108V1150H930V737H902"/>
+
+  <rect class="node-success" x="340" y="1037" width="520" height="94" rx="16"/>
+  <text class="node-inverse" x="600" y="1074">Save the request</text>
+  <text x="600" y="1104" text-anchor="middle" style="font:500 16px 'DM Sans','Segoe UI',sans-serif;fill:#eaf5ee">Create request record and initial Pending status</text>
+  <path class="connector" d="M600 1131V1170"/>
+
+  <rect class="node-primary" x="340" y="1176" width="520" height="76" rx="16"/>
+  <text class="node-title" x="600" y="1208">Request appears in “My Requests”</text>
+  <text class="node-copy" x="600" y="1234">Includes a reference number and current status</text>
+  <path class="connector" d="M600 1252V1291"/>
+
+  <rect class="node" x="310" y="1297" width="580" height="90" rx="16"/>
+  <text class="node-title" x="600" y="1334">Registrar reviews and updates the request</text>
+  <text class="node-copy" x="600" y="1362">Status changes and notes are recorded in history</text>
+
+  <path class="connector" d="M600 1387V1463H340V1480"/>
+  <rect class="lane" x="78" y="1415" width="1044" height="526" rx="22"/>
+  <text class="lane-title" x="112" y="1452">STATUS TRACKING</text>
+
+  <rect class="node-primary" x="145" y="1480" width="390" height="76" rx="16"/>
+  <text class="node-title" x="340" y="1512">Under Review</text>
+  <text class="node-copy" x="340" y="1538">Registrar checks the request</text>
+  <path class="connector" d="M535 1518H650"/>
+  <rect class="node-primary" x="655" y="1480" width="390" height="76" rx="16"/>
+  <text class="node-title" x="850" y="1512">Processing</text>
+  <text class="node-copy" x="850" y="1538">Document is being prepared</text>
+  <path class="connector" d="M850 1556V1593"/>
+
+  <rect class="node-primary" x="655" y="1598" width="390" height="76" rx="16"/>
+  <text class="node-title" x="850" y="1630">Ready for Release</text>
+  <text class="node-copy" x="850" y="1656">Registrar marks the document ready</text>
+  <path class="connector" d="M655 1636H535"/>
+  <rect class="node-success" x="145" y="1598" width="390" height="76" rx="16"/>
+  <text class="node-inverse" x="340" y="1644">Completed</text>
+  <text x="600" y="1707" text-anchor="middle" style="font:600 15px 'DM Sans','Segoe UI',sans-serif;fill:#64736a">Or the registrar rejects the request with a required reason</text>
+
+  <path class="connector-soft" d="M600 1720V1760H340V1790"/>
+  <path class="connector-soft" d="M600 1760H850V1790"/>
+  <rect class="node-warning" x="145" y="1795" width="390" height="92" rx="16"/>
+  <text class="node-title" x="340" y="1832">Student checks My Requests</text>
+  <text class="node-copy" x="340" y="1860">See latest status and registrar note</text>
+  <rect class="node" x="655" y="1795" width="390" height="92" rx="16"/>
+  <text class="node-title" x="850" y="1832">Review request history</text>
+  <text class="node-copy" x="850" y="1860">See status changes and notes</text>
+
+  <path class="connector" d="M600 1908V1960"/>
+  <rect x="515" y="1967" width="170" height="48" rx="24" fill="#197448"/>
+  <text class="node-inverse" x="600" y="1998">END</text>
+  <text class="subtitle" x="600" y="2056" text-anchor="middle">Students check updates in the portal; automatic email/SMS notifications are not included.</text>
+</svg>

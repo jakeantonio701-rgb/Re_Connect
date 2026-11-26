@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1740" viewBox="0 0 1200 1740" role="img" aria-labelledby="title description">
+  <title id="title">ReConnect registrar request workflow</title>
+  <desc id="description">Registrar signs in, reviews student document requests, accepts or rejects them, records status changes and notes, and students track the result in ReConnect.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1L11 6L1 11Z" fill="#62766a"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#173d2a" flood-opacity=".08"/>
+    </filter>
+    <style>
+      .title { font: 800 36px Manrope, "Segoe UI", sans-serif; fill: #173d2a; }
+      .subtitle { font: 500 18px "DM Sans", "Segoe UI", sans-serif; fill: #64736a; }
+      .lane-title { font: 800 15px "DM Sans", "Segoe UI", sans-serif; letter-spacing: 1.5px; fill: #197448; }
+      .node { fill: #fff; stroke: #dce8df; stroke-width: 2; filter: url(#shadow); }
+      .node-primary { fill: #eaf5ee; stroke: #b8d9c2; }
+      .node-success { fill: #197448; stroke: #125c38; }
+      .node-warning { fill: #fff8eb; stroke: #f0d9a8; }
+      .node-error { fill: #fff1ef; stroke: #efc6c0; }
+      .node-title { font: 700 20px "DM Sans", "Segoe UI", sans-serif; fill: #20372a; text-anchor: middle; }
+      .node-copy { font: 500 16px "DM Sans", "Segoe UI", sans-serif; fill: #64736a; text-anchor: middle; }
+      .node-inverse { font: 700 19px "DM Sans", "Segoe UI", sans-serif; fill: #fff; text-anchor: middle; }
+      .small { font: 700 14px "DM Sans", "Segoe UI", sans-serif; fill: #197448; text-anchor: middle; }
+      .connector { fill: none; stroke: #62766a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+      .connector-soft { fill: none; stroke: #91a498; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+      .lane { fill: #f7faf7; stroke: #e5eee7; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="1740" fill="#f1f6f2"/>
+  <rect x="44" y="38" width="1112" height="1664" rx="28" fill="#fff" stroke="#e1ebe3" stroke-width="2"/>
+  <text class="title" x="600" y="103" text-anchor="middle">Registrar Request Workflow</text>
+  <text class="subtitle" x="600" y="140" text-anchor="middle">ReConnect · Celtech College of Olongapo City</text>
+
+  <rect class="lane" x="78" y="178" width="1044" height="1450" rx="22"/>
+  <text class="lane-title" x="112" y="215">REQUEST REVIEW &amp; STATUS UPDATES</text>
+
+  <rect x="524" y="242" width="152" height="48" rx="24" fill="#197448"/>
+  <text class="node-inverse" x="600" y="273">START</text>
+  <path class="connector" d="M600 290V324"/>
+
+  <rect class="node" x="350" y="330" width="500" height="76" rx="16"/>
+  <text class="node-title" x="600" y="362">Registrar signs in</text>
+  <text class="node-copy" x="600" y="388">Use an authorized staff account</text>
+  <path class="connector" d="M600 406V440"/>
+
+  <rect class="node-primary" x="350" y="446" width="500" height="76" rx="16"/>
+  <text class="node-title" x="600" y="478">Open the registrar dashboard</text>
+  <text class="node-copy" x="600" y="504">View request totals and latest submissions</text>
+  <path class="connector" d="M600 522V556"/>
+
+  <rect class="node" x="350" y="562" width="500" height="76" rx="16"/>
+  <text class="node-title" x="600" y="594">Open the request queue</text>
+  <text class="node-copy" x="600" y="620">Search, filter, or select a student request</text>
+  <path class="connector" d="M600 638V672"/>
+
+  <rect class="node" x="350" y="678" width="500" height="92" rx="16"/>
+  <text class="node-title" x="600" y="714">Review request details</text>
+  <text class="node-copy" x="600" y="744">Student number · document · period · purpose</text>
+  <path class="connector" d="M600 770V816"/>
+
+  <path d="M600 816L748 898L600 980L452 898Z" fill="#fff" stroke="#b8d9c2" stroke-width="2.5" filter="url(#shadow)"/>
+  <text class="node-title" x="600" y="892">Accept the request?</text>
+  <text class="node-copy" x="600" y="920">Based on registrar review</text>
+
+  <text class="small" x="560" y="1005">YES</text>
+  <path class="connector" d="M600 980V1030"/>
+  <rect class="node-primary" x="320" y="1036" width="520" height="110" rx="16"/>
+  <text class="node-title" x="580" y="1073">Move through processing stages</text>
+  <text class="node-copy" x="580" y="1100">Under Review → Processing</text>
+  <text class="node-copy" x="580" y="1125">Ready for Release → Completed</text>
+
+  <text class="small" x="800" y="897">NO</text>
+  <path class="connector-soft" d="M748 898H950V1021"/>
+  <rect class="node-error" x="870" y="1027" width="230" height="115" rx="16"/>
+  <text class="node-title" x="985" y="1067">Reject request</text>
+  <text class="node-copy" x="985" y="1095">Enter the required reason</text>
+  <text class="node-copy" x="985" y="1119">for the student</text>
+
+  <path class="connector-soft" d="M600 1146V1170H470V1202"/>
+  <path class="connector-soft" d="M985 1132V1170H730V1202"/>
+  <rect class="node" x="280" y="1208" width="640" height="102" rx="16"/>
+  <text class="node-title" x="600" y="1247">Save the status and registrar note</text>
+  <text class="node-copy" x="600" y="1277">Every status change is added to request history</text>
+  <path class="connector" d="M600 1310V1350"/>
+
+  <rect class="node-warning" x="300" y="1356" width="600" height="88" rx="16"/>
+  <text class="node-title" x="600" y="1392">Student sees the updated request</text>
+  <text class="node-copy" x="600" y="1420">Latest status, registrar note, and request history in the portal</text>
+  <path class="connector" d="M600 1444V1490"/>
+
+  <rect class="node" x="350" y="1496" width="500" height="74" rx="16"/>
+  <text class="node-title" x="600" y="1540">Select another request or sign out</text>
+  <path class="connector" d="M600 1570V1600"/>
+  <rect x="515" y="1606" width="170" height="48" rx="24" fill="#197448"/>
+  <text class="node-inverse" x="600" y="1637">END</text>
+  <text class="subtitle" x="600" y="1682" text-anchor="middle">Updates are visible in ReConnect; automatic email/SMS notices are not included.</text>
+</svg>
